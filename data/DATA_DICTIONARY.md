@@ -1,0 +1,12 @@
+# Data dictionary
+- observation_id: unique synthetic observation key
+- timestamp: ISO-formatted observation time
+- road: illustrative road label
+- latitude / longitude: illustrative coordinates
+- vehicle_volume: simulated vehicle count per observation interval
+- avg_speed_kmh: simulated average speed
+- traffic_density: simulated derived indicator (volume / speed)
+- congestion_pct: simulated index derived from speed
+- weather: simulated category
+- accident_flag: simulated binary flag, not a verified crash
+- data_source: `synthetic_demo`
