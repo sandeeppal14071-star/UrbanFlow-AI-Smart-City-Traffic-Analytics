@@ -34,7 +34,7 @@ cd frontend
 npm install
 npm run dev
 ```
-Open the URL printed by Vite, normally http://localhost:5173.
+Open the URL printed by Vite, normally http://localhost:5174.
 
 ## Features included
 - KPI dashboard with live API-backed filters
